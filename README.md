@@ -18,6 +18,7 @@ A clean, modern frontend clone of the **Swiggy** food delivery web application b
 swiggy-clone-html-css/
 ├── swigy.html          # Main landing page markup
 ├── swigy.css           # Stylesheet for the main landing page
+└── README.md           # Project documentation
 ├── ragistration.html   # User registration page markup
 ├── ragistration.css    # Stylesheet for the registration page
-└── README.md           # Project documentation
+
